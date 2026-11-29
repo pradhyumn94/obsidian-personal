@@ -1,6 +1,11 @@
 Weekly record of what actually happened, not a revision schedule.
 Navigation: [[Engineering Notes Index|Engineering Notes]] · [[HLD Index]] · [[LLD Index]]
 
+## 23-29 Nov 2026
+
+- **2026-11-29 — HLD:** [[FB Live comments]].
+- **2026-11-24 — HLD:** [[WhatsApp]].
+
 ## 2-8 Nov 2026
 
 - **2026-11-04 — HLD:** [[Instagram]].

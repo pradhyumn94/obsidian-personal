@@ -20,7 +20,7 @@ const problems = {
 	"Fundamentals": ["Load Balancer", "API Gateway", "Distributed Cache", "Distributed Lock", "Distributed Rate Limiter", "Logging System", "Metrics Platform"],
 	"Storage": ["URL Shortener", "Dropbox", "Google Drive", "Distributed File System"],
 	"Communication": ["WhatsApp", "Slack", "Email Service", "Notification Service", "Chat Application"],
-	"Social": ["Twitter/X", "Instagram", "Facebook News Feed", "News Aggregator"],
+	"Social": ["Twitter/X", "Instagram", "Facebook News Feed", "FB Live comments", "News Aggregator"],
 	"Search": ["Search Autocomplete", "Search Engine", "Recommendation System", "Yelp"],
 	"Streaming": ["YouTube", "Netflix", "Spotify"],
 	"Commerce": ["Amazon", "Shopping Cart", "Payment Gateway", "Order Management", "Ticket Master"],

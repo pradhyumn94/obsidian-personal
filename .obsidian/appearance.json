@@ -1,5 +1,6 @@
 {
   "theme": "obsidian",
   "cssTheme": "Things",
-  "accentColor": ""
+  "accentColor": "",
+  "showRibbon": true
 }
