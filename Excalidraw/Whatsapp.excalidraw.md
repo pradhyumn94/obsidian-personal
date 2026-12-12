@@ -1,3 +1,202 @@
+---
+excalidraw-plugin: parsed
+tags: [excalidraw]
+---
+
+See also: [[WhatsApp]].
+
+# Excalidraw Data
+
+## Text Elements
+Design a Messaging App Like WhatsApp ^hi-title-cmwu6eozz1urp01adan4bcfs0
+
+Whatsapp is a messaging service that allows users to send and receive encrypted messages and calls from their phones and
+computers. Whatsapp was famously originally built on Erlang (no longer!) and renowned for handling high scale with limited engineering and
+infrastructure outlay. ^hi-subtitle-cmwu6ep001urq01ad7xi8133s
+
+Example ^hi-cmwu6ep001urt01ad6irx23p5
+
+Non-Functional Requirements:
+- Availability > consistency
+- Low latency feed gen
+- System should be scalable
+- ... ^hi-cmwu6ep001urs01adg6dh9rtn
+
+Functional Requirements ^hi-cmwu6ep001uru01adf4956bdx
+
+1. Users should be able to start group chats with multiple participants (limit 100).
+2. Users should be able to send/receive messages.
+3. Users should be able to receive messages sent while they are not online (up to
+30 days).
+4. Users should be able to send/receive media in their messages. ^hi-cmwu6ep001urv01adarrz7ceo
+
+System Scale ^hi-cmwu6ep001urw01ad701u1amc
+
+- 1B DAU ^hi-cmwu6ep001urx01ad5kf3ce8z
+
+Non-Functional Requirements ^hi-cmwu6ep001ury01ada214bzbx
+
+1. Message delivery latency <500ms
+2. Guarantee of delivery
+3. Handle billions of messages
+4. System should be resilient
+
+
+Out of scope
+1.Spam and security concerns
+  ^IBdUfzyOzpFUHVYE1O3l3
+
+Example ^hi-cmwu6kfzq000h3b6wxr69mrtj
+
+Core Entities
+- User
+- Tweet
+- Follow
+         ^hi-cmwu6kfzq000g3b6w9h2a02d7
+
+Core Entities ^hi-cmwu6kfzq000i3b6whhjhukxi
+
+User - interacting with system
+Message - core of system
+Client - user can have multiple devices connected
+Chat - can be 1:1 or groups(<=100 members) ^385FduiFSjbkbsom48UeC
+
+Example ^hi-cmwu6n1a9000x3b6wh0ddcbdi
+
+GET /feed -> Tweet[]
+
+POST /tweets -> Tweet
+body: {
+    content: string
+}
+
+POST /follows -> void
+{
+    userId: string
+} ^hi-cmwu6n1a9000w3b6wj2f1f2pi
+
+API Routes ^hi-cmwu6n1a9000y3b6wn9fvtcgk
+
+// -> createChat
+{
+    "participants": [],
+    "name": ""
+} -> {
+    "chatId": ""
+}
+
+// -> sendMessage
+{
+    "chatId": "",
+    "message": "",
+    "attachments": []
+} -> {
+    "status": "SUCCESS" | "FAILURE",
+    "messageId": ""
+}
+
+// -> createAttachment
+{
+    "body": ...,
+    "hash": 
+} -> {
+    "attachmentId": ""
+} ^hs8-F5RTazU1tA1ZxiOo2
+
+ -> modifyChatParticipants
+{
+    "chatId": "",
+    "userId": "",
+    "operation": "ADD" | "REMOVE"
+} -> "SUCCESS" | "FAILURE" ^SKXDtd3vPivFDRMqxcqAO
+
+ (All messages/commands are sent over Web socket as we need 2 way communication) ^sea_jHypo_JrtWJGpIwXz
+
+// <- chatUpdate
+{
+    "chatId": "",
+    "participants": [],
+} -> "RECEIVED"
+
+
+// <- newMessage
+{
+    "chatId": "",
+    "userId": ""
+    "message": "",
+    "attachments": []
+} -> "RECEIVED" ^FCl_Iqi4Tc_602YolS6x-
+
+High-Level Design ^hi-cmwu6wio7002f3b6w789bt8dv
+
+Simple Example ^hi-cmwu6wio7002i3b6w64b7zl4c
+
+Client ^hi-cmwu6wio7002k3b6wlew0keri
+
+Server ^hi-cmwu6wio7002n3b6wvtkejd9j
+
+DB ^hi-cmwu6wio7002q3b6wlhwmrrv4
+
+Client A ^C9eJsoQAhAZrbAhmKGEg3
+
+L4 Load balancer ^oSmkuMooiRgLWVamVHMpt
+
+Chat server ^BLizc8bWJGCLiy-YcZ5jl
+
+Dynamo DB ^WKweBo7LeOM9qtXFr60Es
+
+ChatTable
+- id
+- participants :[]  ^wcl8mpJoQjeiTjKbaj82o
+
+ChatParticipantTable
+- chatId
+- participantId ^lJvppKwMpxwom1y7nE5qK
+
+ws connection ^wkM7vWfbO4VL93h8PDlLy
+
+L4 Load balancer ^Cggu7k6PvrK88hOZVfTAw
+
+L4 Load balancer ^N6jeaiRpmSgUR0d2ON93d
+
+Client A ^6g7ouFXx_7fBYFiV7rLaN
+
+Client A ^3A2xihRU2ut5GAqwDI97M
+
+Chat server ^UuO-wefx74-WTe_RcM4yO
+
+Chat server ^wGzo2mGKhaUQ-I16Ht7Y5
+
+Redis
+(pub/sub) ^HLyd6jclSjjUPxZzATP5M
+
+Subscribe to
+topics for
+clientId ^fAUx8pWkXK6QxqNQX_q7p
+
+InboxTable
+- reciepientClientId
+- messageId
+
+
+MessageTable
+- id
+- text
+- attachments
+- createdAt
+ ^Fw31Mjev9SGjrvrZnFZAL
+
+Blob storage ^vTV2TeGuCJxCOJIPQBtAh
+
+Upload media ^l4lm4zRi8X0XDoleXHVcZ
+
+ClientTable
+- id
+- userId  ^NWcfns8cY3kll42qspdaU
+
+%%
+## Drawing
+```json
 {
   "type": "excalidraw",
   "version": 2,
@@ -3243,3 +3442,5 @@
   },
   "files": {}
 }
+```
+%%

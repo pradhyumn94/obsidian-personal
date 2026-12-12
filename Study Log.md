@@ -1,6 +1,10 @@
 Weekly record of what actually happened, not a revision schedule.
 Navigation: [[Engineering Notes Index|Engineering Notes]] · [[HLD Index]] · [[LLD Index]]
 
+## 7-13 Dec 2026
+
+- **2026-12-12 — HLD:** [[Facebook News Feed]].
+
 ## 23-29 Nov 2026
 
 - **2026-11-29 — HLD:** [[FB Live comments]].

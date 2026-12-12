@@ -10,7 +10,7 @@ date: 2026-11-24
 
 <!-- EXCALIDRAW_PRACTICE practiceId="cmwu6egf922k701adfz53x710" -->
 
-![[Whatsapp.excalidraw]]
+![[Excalidraw/Whatsapp.excalidraw.md]]
 
 #### Key Takeaways
 

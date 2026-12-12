@@ -1,3 +1,170 @@
+---
+excalidraw-plugin: parsed
+tags: [excalidraw]
+---
+
+See also: [[Instagram]].
+
+# Excalidraw Data
+
+## Text Elements
+Design a Photo Sharing App Like Instagram ^hi-title-cmw0yg2981n7401ad9sa0ds97
+
+Instagram is a social media platform primarily focused on visual content, allowing users to share photos and videos with their
+followers. ^hi-subtitle-cmw0yg2981n7501adg8a62etw
+
+Example ^hi-cmw0yg2981n7801ad7vov4sfd
+
+Non-Functional Requirements:
+- Availability > consistency
+- Low latency feed gen
+- System should be scalable
+- ... ^hi-cmw0yg2981n7701adcjh47yqj
+
+Functional Requirements ^hi-cmw0yg2991n7901adcc3ih81o
+
+1. Users should be able to create posts featuring photos, videos, and a simple caption
+2. Users should be able to follow other users
+3. Users should be able to see a chronological feed of posts from the users they
+follow ^hi-cmw0yg2991n7a01adh51qf331
+
+System Scale ^hi-cmw0yg2991n7b01adcpid2ap3
+
+- 500M DAU with 100M posts per day ^hi-cmw0yg2991n7c01adeqdua5cw
+
+Non-Functional Requirements ^hi-cmw0yg2991n7d01ad1w51cxwr
+
+1. Availability >> consistency for photos and videos
+2. Feed response time << 500ms
+3. Photo and videos should render with minimal latency
+4. Scalable upto 500M DAU with 100M posts
+
+Out of scope:
+1. Authorization and authentication
+2. GDPR compliance and other countries rule compliance
+3. Analytics about users and posts     ^fE4H1dkAe1CEbmB88rOtl
+
+Example ^hi-cmw0ynfyy000y3b6xn0nmc9ey
+
+Core Entities
+- User
+- Tweet
+- Follow
+         ^hi-cmw0ynfyy000x3b6x4gob3o1r
+
+Core Entities ^hi-cmw0ynfyy000z3b6x0rh979dz
+
+
+Post: will have user and media. Image and video post not separate. 
+
+Media: can be images/videos.
+
+Follow: relationship between two users
+
+User: client of our system, will have user details  ^4XftuYvuBdqBbXBbTdsuM
+
+Example ^hi-cmw0ysnpk001p3b6x8cwg52nd
+
+GET /feed -> Tweet[]
+
+POST /tweets -> Tweet
+body: {
+    content: string
+}
+
+POST /follows -> void
+{
+    userId: string
+} ^hi-cmw0ysnpk001o3b6xfnly1t17
+
+API Routes ^hi-cmw0ysnpk001q3b6xri06vavb
+
+
+
+
+GET /feed?limit={pageSize}&from={cursor} -------------> posts[]
+
+
+POST /posts ----------------------------------------> postId
+{
+  "media": mediaUploadId, // uploaded directly using presigned-uploads
+  "caption": "My cool photo!",
+} ^yz_jHP3ACyMM6tXrkGLwC
+
+POST /follows ----------------------------------------> {success:true/false}
+{
+  "followedUserId": "123"
+}
+
+
+
+ ^WmuRI60yJYhbesEMvbgSe
+
+High-Level Design ^hi-cmw0z78jy002r3b6xbhgiin3a
+
+Simple Example ^hi-cmw0z78jy002u3b6xe6lv29k8
+
+Client ^hi-cmw0z78jy002w3b6xmb63zv3f
+
+Server ^hi-cmw0z78jy002z3b6xn2109n29
+
+DB ^hi-cmw0z78jy00323b6x5ucs6lg0
+
+Client ^R-xS9YR0OxW9LDYqQyZpU
+
+API Gateway
+-routing
+-authentication ^7CQhzk22_A-nd_KEI2tNS
+
+Post service ^Cumjx9H8Gd9PCDiOMbZnN
+
+DB
+Postgres ^eWPJW1GPBAxBQlMUewI7G
+
+S3 like
+Block
+Storage ^A2GgStqVxovh5pDP6Y0xo
+
+upload via pre-signed urls ^T3AH-B8cSWANgjF7Zdr4Z
+
+createPost(mediaUploadIds,caption) ^CFETW0YnxAfw6f2PRC-u1
+
+PostTable
+-id
+-userId
+-mediaIds
+-caption
+-createdAt
+-... ^KPAzoP8ns2I7yowXmADJu
+
+Follower service ^-N5MdLJbj18B090hBT2nA
+
+FollowerTable
+-followedId
+-followerId
+-followedAt ^OkCgxtJSu8JftxqvNF-PL
+
+follow(followedUserId) ^hr5l6jn6CzZAbFweYBYWP
+
+Message queue
+-store post ids  ^piSQHSGJvuWvlgf24WgOM
+
+Async feed
+generators ^167hL57rDIxoumzQtPwCQ
+
+Feed cache
+Redis with
+durability ^Iwq7oZBwnYvJ9EojKIk6v
+
+CDN ^mIoRmKhlGVOV5saw8VOk0
+
+media download ^xTbdDs9l1bSy7Y501xnsK
+
+Media processors ^U3qy7Z2wSspl1glEoG985
+
+%%
+## Drawing
+```json
 {
   "type": "excalidraw",
   "version": 2,
@@ -3270,3 +3437,5 @@
   },
   "files": {}
 }
+```
+%%

@@ -1,6 +1,6 @@
 # Design a Photo Sharing App Like Instagram - Practice Notes
 
-![[Excalidraw/Instagram.excalidraw]]
+![[Excalidraw/Instagram.excalidraw.md]]
 
 ### Design a Photo Sharing App Like Instagram Guided Practice - November 4, 2026
 
