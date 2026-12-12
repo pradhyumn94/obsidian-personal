@@ -4,6 +4,7 @@ Navigation: [[Engineering Notes Index|Engineering Notes]] · [[HLD Index]] · [[
 ## 7-13 Dec 2026
 
 - **2026-12-12 — HLD:** [[Facebook News Feed]].
+- **2026-12-12--Revised**: [[Scaling Reads]]
 
 ## 23-29 Nov 2026
 
