@@ -1,6 +1,14 @@
+---
+status: Done
+category: Social
+date: 2026-12-20
+---
+
 # Design a Dating App Like Tinder - Practice Notes
 
 ### Design a Dating App Like Tinder Guided Practice - December 20, 2026
+
+![[Excalidraw/Tinder.excalidraw.md]]
 
 <!-- EXCALIDRAW_PRACTICE practiceId="cmxvpq9l603eh01adwut492gs" -->
 

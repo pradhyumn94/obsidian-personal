@@ -1,6 +1,14 @@
+---
+status: Done
+category: Mobility
+date: 2026-12-19
+---
+
 # Design a Ride-Sharing Service Like Uber - Practice Notes
 
 ### Design a Ride-Sharing Service Like Uber Guided Practice - December 19, 2026
+
+![[Excalidraw/Uber.excalidraw.md]]
 
 <!-- EXCALIDRAW_PRACTICE practiceId="cmxu3phvt0nr201adpz8fkdae" -->
 
