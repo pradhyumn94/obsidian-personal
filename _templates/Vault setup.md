@@ -14,7 +14,7 @@ There's no daily-notes or auto-template automation wired up. Templates in this f
 
 ## Structure
 
-Prep notes live under `Prep 2026/`, numbered by track: `01 LLD/`, `02 HLD/`, `03 Engineering Notes/`, `04 Interview Notes/`. Read the folder guide in [[LLD Index]], [[HLD Index]], or [[Engineering Notes Index]] before adding a note. [[Prep 2026/04 Interview Notes/README|Interview Notes]] retains its README as a landing page.
+Prep notes live under `Prep 2026/`, numbered by track: `01 LLD/`, `02 HLD/`, `03 Engineering Notes/`, `04 Interview Notes/`. Read the folder guide in [[LLD Index]], [[HLD Index]], or [[Engineering Notes Index]] before adding a note. [[Prep/04 Interview Notes/README|Interview Notes]] retains its README as a landing page.
 
 ## Weekly log
 

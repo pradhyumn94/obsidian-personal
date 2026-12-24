@@ -7,7 +7,7 @@
 - Link reusable concepts to Engineering Notes rather than duplicating them.
 
 ## Design References
-- [[Prep 2026/01 LLD/Delivery Framework|Delivery framework]]
+- [[Prep/01 LLD/Delivery Framework|Delivery framework]]
 - [[OOP Concepts]] · [[Design Principles]] · [[Design Patterns Index|Design Patterns]]
 - [[HLD Index]] · [[Engineering Notes Index|Engineering Notes]] · [[Study Log]]
 

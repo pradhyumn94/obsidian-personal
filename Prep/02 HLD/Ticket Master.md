@@ -53,7 +53,7 @@ POST /reservations/:reservationId/confirm { paymentToken }
 - Cached/replica seat maps are hints, not booking authority; reservations and confirmation use the primary.
 - Keep seat availability fresher than mostly static event/venue metadata.
 - Elasticsearch improves full-text/filter queries but adds CDC lag and operational cost.
-- See [[Scaling Reads]], [[Prep 2026/03 Engineering Notes/DB Indexing|DB Indexing]], [[Elasticsearch]].
+- See [[Scaling Reads]], [[Prep/03 Engineering Notes/DB Indexing|DB Indexing]], [[Elasticsearch]].
 - Alternative browsing model: [[Cassandra#Ticketmaster — Ticket Browsing UI|partition seats by section]]; this does not replace the authoritative booking transaction.
 
 ### Live Seat Map

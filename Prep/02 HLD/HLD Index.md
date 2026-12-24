@@ -7,7 +7,7 @@
 - Keep revision takeaways for pre-interview review. Link reusable concepts to Engineering Notes and embed drawings from `Excalidraw/`.
 
 ## Design References
-- [[Prep 2026/02 HLD/Delivery framework|Delivery framework]]
+- [[Prep/02 HLD/Delivery framework|Delivery framework]]
 - [[API design]] · [[Data Modeling]]
 - [[Engineering Notes Index|Engineering Notes]] · [[LLD Index]] · [[Study Log]]
 

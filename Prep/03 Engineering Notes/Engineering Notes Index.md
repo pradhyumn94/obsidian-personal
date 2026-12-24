@@ -16,7 +16,7 @@ Navigation: [[HLD Index]] · [[LLD Index]]
 - [x] [[Change Data Capture (CDC)]]
 - [x] [[CAP Theorem]]
 - [x] [[Consistent hashing]]
-- [x] [[Prep 2026/03 Engineering Notes/Sharding|Sharding]]
+- [x] [[Prep/03 Engineering Notes/Sharding|Sharding]]
 - [x] [[Leader Election, Quorum]]
 - [x] [[Redlock Algorithm]]
 - [x] [[Zookeeper]]
@@ -26,7 +26,7 @@ Navigation: [[HLD Index]] · [[LLD Index]]
 - [x] [[CQRS and Event Sourcing]]
 
 ## Databases & Storage
-- [x] [[Prep 2026/03 Engineering Notes/DB Indexing|DB Indexing]]
+- [x] [[Prep/03 Engineering Notes/DB Indexing|DB Indexing]]
 - [x] [[PostgreSQL]]
 - [x] [[DynamoDB]]
 - [x] [[Cassandra]]
@@ -46,7 +46,7 @@ Navigation: [[HLD Index]] · [[LLD Index]]
 - [x] [[Real-time updates]]
 
 ## Networking & APIs
-- [x] [[Prep 2026/03 Engineering Notes/Networking 101|Networking 101]]
+- [x] [[Prep/03 Engineering Notes/Networking 101|Networking 101]]
 - [x] [[GraphQL Foundations]]
 - [x] [[API Gateway]]
 

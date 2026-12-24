@@ -1,6 +1,6 @@
 # Cassandra
 
-See also: [[DynamoDB]] · [[Consistent hashing]] · [[Prep 2026/03 Engineering Notes/Sharding|Sharding]] · [[CAP Theorem]] · [[Data Modeling]].
+See also: [[DynamoDB]] · [[Consistent hashing]] · [[Prep/03 Engineering Notes/Sharding|Sharding]] · [[CAP Theorem]] · [[Data Modeling]].
 
 ## What it is
 Apache Cassandra is an open-source, distributed, wide-column NoSQL database (Dynamo + Bigtable heritage). Optimized for horizontal scale, high write throughput, and availability over strict consistency.

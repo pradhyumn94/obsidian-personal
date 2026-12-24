@@ -8,7 +8,7 @@ date: 2026-10-25
 
 ![[Excalidraw/Yelp.excalidraw.md]]
 
-See also: [[Proximity Search]] · [[PostgreSQL]] · [[Prep 2026/03 Engineering Notes/DB Indexing|DB Indexing]] · [[Elasticsearch]] · [[Handling Contention]] · [[CAP Theorem]].
+See also: [[Proximity Search]] · [[PostgreSQL]] · [[Prep/03 Engineering Notes/DB Indexing|DB Indexing]] · [[Elasticsearch]] · [[Handling Contention]] · [[CAP Theorem]].
 
 ### Design a Local Business Review Site Like Yelp Guided Practice - October 25, 2026
 
